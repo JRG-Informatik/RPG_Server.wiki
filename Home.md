@@ -3,7 +3,9 @@
 
 ***
 
-## Server
+<details>
+<summary>##Server</summary>
+
 * [new Server](#new Server) ( ) : constructor
 * [setServerEventCallback](#setServerEventCallback) ([ServerEventCallback](#ServerEventCallback) `_serverEventCallback`) : void
 * [getServerEventCallback](#getServerEventCallback) ( ) : ServerEventCallback
@@ -96,8 +98,24 @@ void | Runnable runnable
 
 
 Executes the given `Runnable`on the main thread of the [`Server`](#Server) object
-## ServerEventCallback
-## PacketHandler
-## Packet
-## TCPClient
-## Client
+</details>
+<details>
+<summary>##ServerEventCallback</summary>
+
+</details>
+<details>
+<summary>##PacketHandler</summary>
+
+</details>
+<details>
+<summary>##Packet</summary>
+
+</details>
+<details>
+<summary>##TCPClient</summary>
+
+</details>
+<details>
+<summary>##Client</summary>
+
+</details>
