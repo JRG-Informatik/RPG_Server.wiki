@@ -1,63 +1,64 @@
+
 # RPG_Server Docs
 
 ***
 
 ## Server
-* [new Server](###new Server) ( ) : constructor
-* [setServerEventCallback](###setServerEventCallback) ([ServerEventCallback](##ServerEventCallback) `_serverEventCallback`) : void
-* [getServerEventCallback](###getServerEventCallback) ( ) : ServerEventCallback
-* [getPacketHandler](###getPacketHandler) (int `id`, [PacketHandler](##PacketHandler) `_packetHandler`) : PacketHandler
-* [addPacketHandler](###addPacketHandler) (int `id`, [PacketHandler](##PacketHandler) `_packetHandler`) : void
-* [addPacketHandlers](###addPacketHandlers) (Map<Integer, [`PacketHandler`](###PacketHandler)> `_packetHandlers`) : void
-* [removePacketHandler](###removePacketHandler) (int `_id`) : void
-* [Listen](###Listen) (String `serverIp`, int `port`) : void
-* [SendTCPData](###SendTCPData) (int `_toClient`, [Packet](##Packet) `_packet`) : void
-* [SendTCPDataToAll](###SendTCPDataToAll) (int `_exceptClient`, [Packet](##Packet) `_packet`) : void
-* [ExecuteOnMainThread](###ExecuteOnMainThread) (Runnable `runnable`) : void
+* [new Server](#new Server) ( ) : constructor
+* [setServerEventCallback](#setServerEventCallback) ([ServerEventCallback](#ServerEventCallback) `_serverEventCallback`) : void
+* [getServerEventCallback](#getServerEventCallback) ( ) : ServerEventCallback
+* [getPacketHandler](#getPacketHandler) (int `id`, [PacketHandler](#PacketHandler) `_packetHandler`) : PacketHandler
+* [addPacketHandler](#addPacketHandler) (int `id`, [PacketHandler](#PacketHandler) `_packetHandler`) : void
+* [addPacketHandlers](#addPacketHandlers) (Map<Integer, [`PacketHandler`](###PacketHandler)> `_packetHandlers`) : void
+* [removePacketHandler](#removePacketHandler) (int `_id`) : void
+* [Listen](#Listen) (String `serverIp`, int `port`) : void
+* [SendTCPData](#SendTCPData) (int `_toClient`, [Packet](#Packet) `_packet`) : void
+* [SendTCPDataToAll](#SendTCPDataToAll) (int `_exceptClient`, [Packet](#Packet) `_packet`) : void
+* [ExecuteOnMainThread](#ExecuteOnMainThread) (Runnable `runnable`) : void
 ### new Server
 Type | Parameter
 --- | ---
 constructor | 
 
-Creates a new [`Server`](##Server) Object
+Creates a new [`Server`](#Server) Object
 ### setServerEventCallback
 Type | Parameter
 --- | ---
-void | [ServerEventCallback](##ServerEventCallback) 
+void | [ServerEventCallback](#ServerEventCallback) 
 
-Sets the [`ServerEventCallback`](##ServerEventCallback) object of the [`Server`](##Server) object
+Sets the [`ServerEventCallback`](#ServerEventCallback) object of the [`Server`](#Server) object
 ### getServerEventCallback
 Type | Parameter
 --- | ---
 ServerEventCallback | 
 
-Returns the [`ServerEventCallback`](##ServerEventCallback) object of the [`Server`](##Server) object
+Returns the [`ServerEventCallback`](#ServerEventCallback) object of the [`Server`](#Server) object
 ### getPacketHandler
 Type | Parameter
 --- | ---
 PacketHandler | int 
- | [PacketHandler](##PacketHandler) 
+ | [PacketHandler](#PacketHandler) 
 
-Returns the [`PacketHandler`](##PacketHandler) object of the [`Server`](##Server) object
+Returns the [`PacketHandler`](#PacketHandler) object of the [`Server`](#Server) object
 ### addPacketHandler
 Type | Parameter
 --- | ---
 void | int 
- | [PacketHandler](##PacketHandler) 
+ | [PacketHandler](#PacketHandler) 
 
-Adds a [`PacketHandler`](##PacketHandler) object to the [`PacketHandler`](##PacketHandler) List of the [`Server`](##Server) object
+Adds a [`PacketHandler`](#PacketHandler) object to the [`PacketHandler`](#PacketHandler) List of the [`Server`](#Server) object
 ### addPacketHandlers
 Type | Parameter
 --- | ---
 void | Map<Integer, [`PacketHandler`](###PacketHandler)> 
 
-Adds a Collection of [`PacketHandler`](##PacketHandler) objects to the [`PacketHandler`](##PacketHandler) List of the [`Server`](##Server) object
+Adds a Collection of [`PacketHandler`](#PacketHandler) objects to the [`PacketHandler`](#PacketHandler) List of the [`Server`](#Server) object
 ### removePacketHandler
 Type | Parameter
 --- | ---
 void | int 
 
-Removes the [`PacketHandler`](##PacketHandler) with the given `_id` from the [`PacketHandler`](##PacketHandler) List of the [`Server`](##Server) object
+Removes the [`PacketHandler`](#PacketHandler) with the given `_id` from the [`PacketHandler`](#PacketHandler) List of the [`Server`](#Server) object
 ### Listen
 Type | Parameter
 --- | ---
@@ -70,22 +71,22 @@ Throws Exception if connection failes
 Type | Parameter
 --- | ---
 void | int 
- | [Packet](##Packet) 
+ | [Packet](#Packet) 
 
-sends the [`Packet`](##Packet) to the specified Client
+sends the [`Packet`](#Packet) to the specified Client
 ### SendTCPDataToAll
 Type | Parameter
 --- | ---
 void | int 
- | [Packet](##Packet) 
+ | [Packet](#Packet) 
 
-sends the [`Packet`](##Packet) to all except the specified Client
+sends the [`Packet`](#Packet) to all except the specified Client
 ### ExecuteOnMainThread
 Type | Parameter
 --- | ---
 void | Runnable 
 
-Executes the given `Runnable`on the main thread of the [`Server`](##Server) object
+Executes the given `Runnable`on the main thread of the [`Server`](#Server) object
 ## ServerEventCallback
 ## PacketHandler
 ## Packet
