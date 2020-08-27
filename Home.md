@@ -38,7 +38,7 @@ Returns the [`ServerEventCallback`](#ServerEventCallback) object of the [`Server
 Type | Parameter
 --- | ---
 PacketHandler | int id 
- | &nbsp; [PacketHandler](#PacketHandler) _packetHandler 
+ &nbsp; | [PacketHandler](#PacketHandler) _packetHandler 
 
 
 Returns the [`PacketHandler`](#PacketHandler) object of the [`Server`](#Server) object
@@ -46,7 +46,7 @@ Returns the [`PacketHandler`](#PacketHandler) object of the [`Server`](#Server) 
 Type | Parameter
 --- | ---
 void | int id 
- | &nbsp; [PacketHandler](#PacketHandler) _packetHandler 
+ &nbsp; | [PacketHandler](#PacketHandler) _packetHandler 
 
 
 Adds a [`PacketHandler`](#PacketHandler) object to the [`PacketHandler`](#PacketHandler) List of the [`Server`](#Server) object
@@ -68,7 +68,7 @@ Removes the [`PacketHandler`](#PacketHandler) with the given `_id` from the [`Pa
 Type | Parameter
 --- | ---
 void | String serverIp 
- | &nbsp; int port 
+ &nbsp; | int port 
 
 
 Tries ro listen on `serverIp` with the given `port`.
@@ -77,7 +77,7 @@ Throws Exception if connection failes
 Type | Parameter
 --- | ---
 void | int _toClient 
- | &nbsp; [Packet](#Packet) _packet 
+ &nbsp; | [Packet](#Packet) _packet 
 
 
 sends the [`Packet`](#Packet) to the specified Client
@@ -85,7 +85,7 @@ sends the [`Packet`](#Packet) to the specified Client
 Type | Parameter
 --- | ---
 void | int _exceptClient 
- | &nbsp; [Packet](#Packet) _packet 
+ &nbsp; | [Packet](#Packet) _packet 
 
 
 sends the [`Packet`](#Packet) to all except the specified Client
