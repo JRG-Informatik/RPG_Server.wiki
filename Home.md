@@ -7,7 +7,7 @@
 <details>
 <summary>Click to see details!</summary>
 
-* [new Server](#new Server) ( ) : constructor
+* [new Server](#new-server) ( ) : constructor
 * [setServerEventCallback](#setServerEventCallback) ([ServerEventCallback](#ServerEventCallback) `_serverEventCallback`) : void
 * [getServerEventCallback](#getServerEventCallback) ( ) : ServerEventCallback
 * [getPacketHandler](#getPacketHandler) (int `id`, [PacketHandler](#PacketHandler) `_packetHandler`) : PacketHandler
