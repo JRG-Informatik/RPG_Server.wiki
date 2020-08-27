@@ -24,7 +24,8 @@ Creates a new [`Server`](#Server) Object
 ### setServerEventCallback
 Type | Parameter
 --- | ---
-void | [ServerEventCallback](#ServerEventCallback) 
+void | [ServerEventCallback](#ServerEventCallback) _serverEventCallback 
+ 
 
 Sets the [`ServerEventCallback`](#ServerEventCallback) object of the [`Server`](#Server) object
 ### getServerEventCallback
@@ -36,55 +37,63 @@ Returns the [`ServerEventCallback`](#ServerEventCallback) object of the [`Server
 ### getPacketHandler
 Type | Parameter
 --- | ---
-PacketHandler | int 
- | [PacketHandler](#PacketHandler) 
+PacketHandler | int id 
+ | [PacketHandler](#PacketHandler) _packetHandler 
+ 
 
 Returns the [`PacketHandler`](#PacketHandler) object of the [`Server`](#Server) object
 ### addPacketHandler
 Type | Parameter
 --- | ---
-void | int 
- | [PacketHandler](#PacketHandler) 
+void | int id 
+ | [PacketHandler](#PacketHandler) _packetHandler 
+ 
 
 Adds a [`PacketHandler`](#PacketHandler) object to the [`PacketHandler`](#PacketHandler) List of the [`Server`](#Server) object
 ### addPacketHandlers
 Type | Parameter
 --- | ---
-void | Map<Integer, [`PacketHandler`](###PacketHandler)> 
+void | Map<Integer, [`PacketHandler`](###PacketHandler)> _packetHandlers 
+ 
 
 Adds a Collection of [`PacketHandler`](#PacketHandler) objects to the [`PacketHandler`](#PacketHandler) List of the [`Server`](#Server) object
 ### removePacketHandler
 Type | Parameter
 --- | ---
-void | int 
+void | int _id 
+ 
 
 Removes the [`PacketHandler`](#PacketHandler) with the given `_id` from the [`PacketHandler`](#PacketHandler) List of the [`Server`](#Server) object
 ### Listen
 Type | Parameter
 --- | ---
-void | String 
- | int 
+void | String serverIp 
+ | int port 
+ 
 
 Tries ro listen on `serverIp` with the given `port`.
 Throws Exception if connection failes
 ### SendTCPData
 Type | Parameter
 --- | ---
-void | int 
- | [Packet](#Packet) 
+void | int _toClient 
+ | [Packet](#Packet) _packet 
+ 
 
 sends the [`Packet`](#Packet) to the specified Client
 ### SendTCPDataToAll
 Type | Parameter
 --- | ---
-void | int 
- | [Packet](#Packet) 
+void | int _exceptClient 
+ | [Packet](#Packet) _packet 
+ 
 
 sends the [`Packet`](#Packet) to all except the specified Client
 ### ExecuteOnMainThread
 Type | Parameter
 --- | ---
-void | Runnable 
+void | Runnable runnable 
+ 
 
 Executes the given `Runnable`on the main thread of the [`Server`](#Server) object
 ## ServerEventCallback
