@@ -108,19 +108,19 @@ Quick Navigation for the RPG_Server navigation
 <details>
 <summary>Child Objects!</summary>
 
->* [new_TCPClient](#new_TCPClient) (int `_id`, [Client](#Client) `_client`) : constructor
->* [Connect](#Connect) (Socket `_socket`) : void
->* [ReadData](#ReadData) () : void
->* [HandleData](#HandleData) (byte[] `_data`) : boolean
->* [SendData](#SendData) ([Packet](#Packet) `_packet`) : void
->* [Disconnect](#Disconnect) () : void
->* [client](#client) : [Client](#Client)
->* [ID](#ID) : int
->* [socket](#socket) : Socket
->* [receivedData](#receivedData) : [Packet](#Packet)
->* [stream](#stream) : InputStream
->* [connected](#connected) : boolean
->* [receiveBufferSize](#receiveBufferSize) : int
+>* [new_TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#new_TCPClient) (int `_id`, [Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `_client`) : constructor
+>* [Connect](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#Connect) (Socket `_socket`) : void
+>* [ReadData](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#ReadData) () : void
+>* [HandleData](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#HandleData) (byte[] `_data`) : boolean
+>* [SendData](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#SendData) ([Packet](#Packet) `_packet`) : void
+>* [Disconnect](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#Disconnect) () : void
+>* [client](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#client) : [Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client)
+>* [ID](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#ID) : int
+>* [socket](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#socket) : Socket
+>* [receivedData](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#receivedData) : [Packet](#Packet)
+>* [stream](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#stream) : InputStream
+>* [connected](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#connected) : boolean
+>* [receiveBufferSize](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#receiveBufferSize) : int
 
 </details>
 
@@ -130,8 +130,8 @@ Quick Navigation for the RPG_Server navigation
 <details>
 <summary>Child Objects!</summary>
 
->* [ExecuteOnMainThread](#ExecuteOnMainThread) (Runnable `runnable`) : void
->* [UpdateMain](#UpdateMain) () : void
+>* [ExecuteOnMainThread](https://github.com/JRG-Informatik/RPG_Server/wiki/ThreadManager#ExecuteOnMainThread) (Runnable `runnable`) : void
+>* [UpdateMain](https://github.com/JRG-Informatik/RPG_Server/wiki/ThreadManager#UpdateMain) () : void
 
 </details>
 
