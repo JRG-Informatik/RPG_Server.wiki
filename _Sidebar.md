@@ -35,11 +35,11 @@ Quick Navigation for the RPG_Server navigation
 <details>
 <summary>Child Objects!</summary>
 
->* [new_Client](#new_Client) (int `_id`, [Server](#Server) `_server`) : constructor
->* [BroadcastTCPData](#BroadcastTCPData) ([Packet](#Packet) `_packet`) : void
->* [ID](#ID) : int
->* [server](#server) : [Server](#Server)
->* [tcp](#tcp) : [TCPClient](#TCPClient)
+>* [new_Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#new_Client) (int `_id`, [Server](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#Server) `_server`) : constructor
+>* [BroadcastTCPData](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#BroadcastTCPData) ([Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
+>* [ID](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#ID) : int
+>* [server](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#server) : [Server](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#Server)
+>* [tcp](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#tcp) : [TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient)
 
 </details>
 
@@ -49,21 +49,21 @@ Quick Navigation for the RPG_Server navigation
 <details>
 <summary>Child Objects!</summary>
 
->* [ReadByte](#ReadByte) () : byte
->* [ReadBytes](#ReadBytes) (int `_length`) : byte[]
->* [ReadShort](#ReadShort) () : short
->* [ReadInt](#ReadInt) () : int
->* [ReadLong](#ReadLong) () : long
->* [ReadFloat](#ReadFloat) () : float
->* [ReadBoolean](#ReadBoolean) () : boolean
->* [ReadString](#ReadString) () : String
->* [toString](#toString_0) () : String
->* [bytesToHex](#bytesToHex) (byte[] `bytes`) : String
->* [close](#close) () : void
->* [Length](#Length) () : return
->* [buffer](#buffer) : List<Byte>
->* [readPos](#readPos) : int
->* [disposed](#disposed) : boolean
+>* [ReadByte](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadByte) () : byte
+>* [ReadBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadBytes) (int `_length`) : byte[]
+>* [ReadShort](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadShort) () : short
+>* [ReadInt](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadInt) () : int
+>* [ReadLong](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadLong) () : long
+>* [ReadFloat](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadFloat) () : float
+>* [ReadBoolean](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadBoolean) () : boolean
+>* [ReadString](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#ReadString) () : String
+>* [toString](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#toString_0) () : String
+>* [bytesToHex](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#bytesToHex) (byte[] `bytes`) : String
+>* [close](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#close) () : void
+>* [Length](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Length) () : return
+>* [buffer](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#buffer) : List<Byte>
+>* [readPos](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#readPos) : int
+>* [disposed](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#disposed) : boolean
 
 </details>
 
@@ -73,32 +73,32 @@ Quick Navigation for the RPG_Server navigation
 <details>
 <summary>Child Objects!</summary>
 
->* [setServerEventCallback](#setServerEventCallback) ([ServerEventCallback](#ServerEventCallback) `_serverEventCallback`) : void
->* [getServerEventCallback](#getServerEventCallback) () : [ServerEventCallback](#ServerEventCallback)
->* [getPacketHandler](#getPacketHandler) (int `id`) : [PacketHandler](#PacketHandler)
->* [addPacketHandler](#addPacketHandler) (int `id`, [PacketHandler](#PacketHandler) `packetHandler`) : void
->* [addPacketHandlers](#addPacketHandlers) (Map<Integer,  PacketHandler> `_packetHandlers`) : void
->* [removePacketHandler](#removePacketHandler) (int `id`) : void
->* [new_Server](#new_Server) () : constructor
->* [Listen](#Listen) (int `port`) : void
->* [Listen](#Listen_0) (String `serverIp`, int `port`) : void
->* [TCPListen](#TCPListen) () : void
->* [SendTCPData](#SendTCPData) (int `_toClient`, [Packet](#Packet) `_packet`) : void
->* [SendTCPDataToAll](#SendTCPDataToAll) ([Packet](#Packet) `_packet`) : void
->* [SendTCPDataToAll](#SendTCPDataToAll_0) (int `_exceptClient`, [Packet](#Packet) `_packet`) : void
->* [ExecuteOnMainThread](#ExecuteOnMainThread) (Runnable `runnable`) : void
->* [ServerEventCallback](#ServerEventCallback) : interface
->>* [OnClientConnection](#OnClientConnection) ([Client](#Client) `client`) : void
->>* [OnClientConnectionAuthenticated](#OnClientConnectionAuthenticated) ([Client](#Client) `client`) : void
->>* [OnClientDisconnect](#OnClientDisconnect) ([Client](#Client) `client`) : void
->>* [OnClientTCPDisconnect](#OnClientTCPDisconnect) ([TCPClient](#TCPClient) `tcpClient`) : void
->>* [OnReceiveTCPPacket](#OnReceiveTCPPacket) ([TCPClient](#TCPClient) `tcpClient`, [Packet](#Packet) `packet`) : void
->>* [OnDispatchTCPPacket](#OnDispatchTCPPacket) ([TCPClient](#TCPClient) `tcpClient`, [Packet](#Packet) `packet`) : void
->* [PacketHandler](#PacketHandler) : interface
->>* [callback](#callback) (int `_fromClient`, [Packet](#Packet) `_packet`) : void
->* [server](#server) : ServerSocket
->* [listen](#listen) : boolean
->* [serverEventCallback](#serverEventCallback) : [ServerEventCallback](#ServerEventCallback)
+>* [setServerEventCallback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#setServerEventCallback) ([ServerEventCallback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#ServerEventCallback) `_serverEventCallback`) : void
+>* [getServerEventCallback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#getServerEventCallback) () : [ServerEventCallback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#ServerEventCallback)
+>* [getPacketHandler](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#getPacketHandler) (int `id`) : [PacketHandler](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#PacketHandler)
+>* [addPacketHandler](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#addPacketHandler) (int `id`, [PacketHandler](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#PacketHandler) `packetHandler`) : void
+>* [addPacketHandlers](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#addPacketHandlers) (Map<Integer,  [PacketHandler](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#PacketHandler)> `_packetHandlers`) : void
+>* [removePacketHandler](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#removePacketHandler) (int `id`) : void
+>* [new_Server](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#new_Server) () : constructor
+>* [Listen](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#Listen) (int `port`) : void
+>* [Listen](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#Listen_0) (String `serverIp`, int `port`) : void
+>* [TCPListen](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#TCPListen) () : void
+>* [SendTCPData](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#SendTCPData) (int `_toClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
+>* [SendTCPDataToAll](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#SendTCPDataToAll) ([Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
+>* [SendTCPDataToAll](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#SendTCPDataToAll_0) (int `_exceptClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
+>* [ExecuteOnMainThread](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#ExecuteOnMainThread) (Runnable `runnable`) : void
+>* [ServerEventCallback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#ServerEventCallback) : interface
+>>* [OnClientConnection](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#OnClientConnection) ([Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`) : void
+>>* [OnClientConnectionAuthenticated](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#OnClientConnectionAuthenticated) ([Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`) : void
+>>* [OnClientDisconnect](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#OnClientDisconnect) ([Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`) : void
+>>* [OnClientTCPDisconnect](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#OnClientTCPDisconnect) ([TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`) : void
+>>* [OnReceiveTCPPacket](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#OnReceiveTCPPacket) ([TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `packet`) : void
+>>* [OnDispatchTCPPacket](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#OnDispatchTCPPacket) ([TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `packet`) : void
+>* [PacketHandler](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#PacketHandler) : interface
+>>* [callback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#callback) (int `_fromClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
+>* [server](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#server) : ServerSocket
+>* [listen](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#listen) : boolean
+>* [serverEventCallback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#serverEventCallback) : [ServerEventCallback](https://github.com/JRG-Informatik/RPG_Server/wiki/Server#ServerEventCallback)
 
 </details>
 
