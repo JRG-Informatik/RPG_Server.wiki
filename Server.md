@@ -168,9 +168,6 @@
 >
 >
 >
-><details>
-><summary>Child Objects!</summary>
->
 >
 >>### OnClientConnection
 >>
@@ -229,8 +226,8 @@
 >>
 >>    
 >
->---
-></details>
+>
+>
 >
 >    
 >### PacketHandler
@@ -241,9 +238,6 @@
 >&nbsp; | static
 >
 >
->
-><details>
-><summary>Child Objects!</summary>
 >
 >
 >>### callback
@@ -257,8 +251,7 @@
 >>
 >>    
 >
->---
-></details>
+>
 >
 >    
 >### server
