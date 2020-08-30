@@ -2,7 +2,7 @@
 Documentation
 
 
-## [BitConverter](/BitConverter)
+## [BitConverter](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter)
 
 ## Client
 <details>
