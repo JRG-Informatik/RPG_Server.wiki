@@ -6,26 +6,26 @@ Quick Navigation for the RPG_Server navigation
 <details>
 <summary>Child Objects!</summary>
 
->* [GetBytes](#GetBytes) (boolean `x`) : byte[]
->* [GetBytes](#GetBytes_0) (char `c`) : byte[]
->* [GetBytes](#GetBytes_1) (double `x`) : byte[]
->* [GetBytes](#GetBytes_2) (short `x`) : byte[]
->* [GetBytes](#GetBytes_3) (int `x`) : byte[]
->* [GetBytes](#GetBytes_4) (long `x`) : byte[]
->* [GetBytes](#GetBytes_5) (float `x`) : byte[]
->* [GetBytes](#GetBytes_6) (String `x`) : byte[]
->* [doubleToInt64Bits](#doubleToInt64Bits) (double `x`) : long
->* [int64BitsToDouble](#int64BitsToDouble) (long `x`) : double
->* [toBoolean](#toBoolean) (byte[] `bytes`, int `index`) : boolean
->* [toChar](#toChar) (byte[] `bytes`, int `index`) : char
->* [toDouble](#toDouble) (byte[] `bytes`, int `index`) : double
->* [toInt16](#toInt16) (byte[] `bytes`, int `index`) : short
->* [toInt32](#toInt32) (byte[] `bytes`, int `index`) : int
->* [toInt64](#toInt64) (byte[] `bytes`, int `index`) : long
->* [toSingle](#toSingle) (byte[] `bytes`, int `index`) : float
->* [toString](#toString_0) (byte[] `bytes`) : String
->* [toByteArray](#toByteArray) (byte[] `bytes`) : Byte[]
->* [tobyteArray](#tobyteArray) (Byte[] `Bytes`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes) (boolean `x`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes_0) (char `c`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes_1) (double `x`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes_2) (short `x`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes_3) (int `x`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes_4) (long `x`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes_5) (float `x`) : byte[]
+>* [GetBytes](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#GetBytes_6) (String `x`) : byte[]
+>* [doubleToInt64Bits](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#doubleToInt64Bits) (double `x`) : long
+>* [int64BitsToDouble](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#int64BitsToDouble) (long `x`) : double
+>* [toBoolean](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toBoolean) (byte[] `bytes`, int `index`) : boolean
+>* [toChar](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toChar) (byte[] `bytes`, int `index`) : char
+>* [toDouble](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toDouble) (byte[] `bytes`, int `index`) : double
+>* [toInt16](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toInt16) (byte[] `bytes`, int `index`) : short
+>* [toInt32](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toInt32) (byte[] `bytes`, int `index`) : int
+>* [toInt64](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toInt64) (byte[] `bytes`, int `index`) : long
+>* [toSingle](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toSingle) (byte[] `bytes`, int `index`) : float
+>* [toString](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toString_0) (byte[] `bytes`) : String
+>* [toByteArray](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#toByteArray) (byte[] `bytes`) : Byte[]
+>* [tobyteArray](https://github.com/JRG-Informatik/RPG_Server/wiki/BitConverter#tobyteArray) (Byte[] `Bytes`) : byte[]
 
 </details>
 
