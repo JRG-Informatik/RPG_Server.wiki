@@ -10,19 +10,19 @@
 >* [Listen](#Listen) (int `port`) : void
 >* [Listen](#Listen_0) (String `serverIp`, int `port`) : void
 >* [TCPListen](#TCPListen) () : void
->* [SendTCPData](#SendTCPData) (int `_toClient`, [Packet](#Packet) `_packet`) : void
->* [SendTCPDataToAll](#SendTCPDataToAll) ([Packet](#Packet) `_packet`) : void
->* [SendTCPDataToAll](#SendTCPDataToAll_0) (int `_exceptClient`, [Packet](#Packet) `_packet`) : void
+>* [SendTCPData](#SendTCPData) (int `_toClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
+>* [SendTCPDataToAll](#SendTCPDataToAll) ([Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
+>* [SendTCPDataToAll](#SendTCPDataToAll_0) (int `_exceptClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
 >* [ExecuteOnMainThread](#ExecuteOnMainThread) (Runnable `runnable`) : void
 >* [ServerEventCallback](#ServerEventCallback) : interface
->>* [OnClientConnection](#OnClientConnection) ([Client](#Client) `client`) : void
->>* [OnClientConnectionAuthenticated](#OnClientConnectionAuthenticated) ([Client](#Client) `client`) : void
->>* [OnClientDisconnect](#OnClientDisconnect) ([Client](#Client) `client`) : void
->>* [OnClientTCPDisconnect](#OnClientTCPDisconnect) ([TCPClient](#TCPClient) `tcpClient`) : void
->>* [OnReceiveTCPPacket](#OnReceiveTCPPacket) ([TCPClient](#TCPClient) `tcpClient`, [Packet](#Packet) `packet`) : void
->>* [OnDispatchTCPPacket](#OnDispatchTCPPacket) ([TCPClient](#TCPClient) `tcpClient`, [Packet](#Packet) `packet`) : void
+>>* [OnClientConnection](#OnClientConnection) ([Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`) : void
+>>* [OnClientConnectionAuthenticated](#OnClientConnectionAuthenticated) ([Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`) : void
+>>* [OnClientDisconnect](#OnClientDisconnect) ([Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`) : void
+>>* [OnClientTCPDisconnect](#OnClientTCPDisconnect) ([TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`) : void
+>>* [OnReceiveTCPPacket](#OnReceiveTCPPacket) ([TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `packet`) : void
+>>* [OnDispatchTCPPacket](#OnDispatchTCPPacket) ([TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `packet`) : void
 >* [PacketHandler](#PacketHandler) : interface
->>* [callback](#callback) (int `_fromClient`, [Packet](#Packet) `_packet`) : void
+>>* [callback](#callback) (int `_fromClient`, [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`) : void
 >* [server](#server) : ServerSocket
 >* [listen](#listen) : boolean
 >* [serverEventCallback](#serverEventCallback) : [ServerEventCallback](#ServerEventCallback)
@@ -126,7 +126,7 @@
 >Type | Identifier | Parameter
 >--- | --- | ---
 >void | public | int `_toClient`
->&nbsp; | &nbsp; | [Packet](#Packet) `_packet`
+>&nbsp; | &nbsp; | [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`
 >
 >
 >
@@ -135,7 +135,7 @@
 >
 >Type | Identifier | Parameter
 >--- | --- | ---
->void | public | [Packet](#Packet) `_packet`
+>void | public | [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`
 >
 >
 >
@@ -145,7 +145,7 @@
 >Type | Identifier | Parameter
 >--- | --- | ---
 >void | public | int `_exceptClient`
->&nbsp; | &nbsp; | [Packet](#Packet) `_packet`
+>&nbsp; | &nbsp; | [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`
 >
 >
 >
@@ -173,7 +173,7 @@
 >>
 >>Type | Identifier | Parameter
 >>--- | --- | ---
->>void | &nbsp; | [Client](#Client) `client`
+>>void | &nbsp; | [Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`
 >>
 >>
 >>
@@ -182,7 +182,7 @@
 >>
 >>Type | Identifier | Parameter
 >>--- | --- | ---
->>void | &nbsp; | [Client](#Client) `client`
+>>void | &nbsp; | [Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`
 >>
 >>
 >>
@@ -191,7 +191,7 @@
 >>
 >>Type | Identifier | Parameter
 >>--- | --- | ---
->>void | &nbsp; | [Client](#Client) `client`
+>>void | &nbsp; | [Client](https://github.com/JRG-Informatik/RPG_Server/wiki/Client#Client) `client`
 >>
 >>
 >>
@@ -200,7 +200,7 @@
 >>
 >>Type | Identifier | Parameter
 >>--- | --- | ---
->>void | &nbsp; | [TCPClient](#TCPClient) `tcpClient`
+>>void | &nbsp; | [TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`
 >>
 >>
 >>
@@ -209,8 +209,8 @@
 >>
 >>Type | Identifier | Parameter
 >>--- | --- | ---
->>void | &nbsp; | [TCPClient](#TCPClient) `tcpClient`
->>&nbsp; | &nbsp; | [Packet](#Packet) `packet`
+>>void | &nbsp; | [TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`
+>>&nbsp; | &nbsp; | [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `packet`
 >>
 >>
 >>
@@ -219,8 +219,8 @@
 >>
 >>Type | Identifier | Parameter
 >>--- | --- | ---
->>void | &nbsp; | [TCPClient](#TCPClient) `tcpClient`
->>&nbsp; | &nbsp; | [Packet](#Packet) `packet`
+>>void | &nbsp; | [TCPClient](https://github.com/JRG-Informatik/RPG_Server/wiki/TCPClient#TCPClient) `tcpClient`
+>>&nbsp; | &nbsp; | [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `packet`
 >>
 >>
 >>
@@ -245,7 +245,7 @@
 >>Type | Identifier | Parameter
 >>--- | --- | ---
 >>void | &nbsp; | int `_fromClient`
->>&nbsp; | &nbsp; | [Packet](#Packet) `_packet`
+>>&nbsp; | &nbsp; | [Packet](https://github.com/JRG-Informatik/RPG_Server/wiki/Packet#Packet) `_packet`
 >>
 >>
 >>
